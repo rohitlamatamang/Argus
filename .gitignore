@@ -1,0 +1,20 @@
+# .gitignore
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Node (for later when we add backend)
+node_modules/
+
+# Environment files — NEVER commit secrets
+.env
+*.env
+
+# Build output (for later)
+dist/
+build/
